@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .box{ */
+    /* height: 300px; */
+    /* width: 300px; */
+    /* background-color: antiquewhite; */
+    /* border:10px solid rgb(13, 140, 209); */
+    /* border: 10px dashed green; */
+    /* border: 10px dotted green; */
+    /* border: 10px double green; */
+    /* border: 10px ridge rgb(128, 0, 0); */
+    /* border: 10px groove rgb(128, 0, 0); */
+/* 
+    border-top: 10px solid rgb(255, 0, 0);
+    border-right: 10px double rgb(255, 3, 188);
+    border-bottom: 10px dotted blueviolet;
+    border-left: 10px dashed rgb(0, 255, 13); */
+/* } */
+/* 
+.card{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    border-radius: 50% ;
+} */
+/* 
+
+.box{
+    height: 600px;
+    width: 600px;
+    border-radius: 0px 50px;
+    border: 2px solid black;
+    padding-left:50px ;
+    padding-top: 40px;
+}
+
+.card
+{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+} */
+
+
+/* input{
+    height: 50px;
+    width: 500px;
+    border: none;
+    background-color: rgb(255, 0, 0);
+    border-radius: 20px;
+    color: white;
+    font-size: 20px;
+    padding-left: 40px;
+}
+
+input:focus{
+    outline: none;
+} */
+
+
+.box{
+    height: 90%;
+    width: 90%;
+    background-color: rgb(148, 148, 148);
+}
+
+
+.navbar{
+    height: 70px;
+    width: 100%;
+    background-color: blue;
+    display: flex;
+}
+
+.logo{
+    height: 100%;
+    width: 30%;
+    background-color: rgb(255, 1, 1);
+}
+
+.menus{
+    height: 100%;
+    width: 70%;
+    background-color: aqua;
+}
+
+.container{
+    height:calc(100% - 70px);
+    width: 100%;
+    background-color: brown;
+    display: flex;
+}
+
+.left-container{
+    height: 100%;
+    width: 50%;
+    background-color: lightgreen;
+}
+
+.right-container{
+    height: 100%;
+    width: 50%;
+    background-color: cadetblue;
+}

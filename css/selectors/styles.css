@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(168, 94, 140);
+}
+
+
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: orange;
+}
+
+
+.container1{
+    height: 100%;
+    width: 100%;
+    background-color: red;
+}
+.container2{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(168, 168, 168);
+}
+
+.container3{
+    height: 100%;
+    width: 100%;
+    background-color: blue;
+}
+
+.container4{
+    height: 100%;
+    width: 100%;
+    background-color: aqua;
+}
+
+
+.container5{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(51, 28, 179);
+}
+
